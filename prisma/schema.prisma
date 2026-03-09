@@ -16,6 +16,9 @@ enum ProfileType {
   DESIGNER
   MARKETER
   MANAGER
+  ENTREPRENEUR
+  STUDENT
+  FITNESS
   OTHER
 }
 
@@ -38,6 +41,7 @@ model User {
   name            String?
   profileType     ProfileType      @default(OTHER)
   techLevel       TechLevel        @default(BEGINNER)
+  focus           String?
   createdAt       DateTime         @default(now())
   recommendations Recommendation[]
 }
